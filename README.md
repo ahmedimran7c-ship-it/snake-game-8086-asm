@@ -20,6 +20,11 @@ A classic Snake game written in 8086 Assembly Language for the **EMU8086** micro
 2. Load `SNAKE.ASM`.
 3. Click **Emulate** and then **Run**.
 
+## Screenshots
+| Welcome Screen | Gameplay |
+| :---: | :---: |
+| ![Welcome Screen](Screenshot/Welcome.png) | ![Gameplay](Screenshot/Gameplay.png) |
+
 ## Collaborators
 - Atta ur Rehman
 
